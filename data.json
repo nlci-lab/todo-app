@@ -1,0 +1,33 @@
+{
+  "todos": [
+    {
+      "id": 1769933911273,
+      "item": "ok",
+      "status": false,
+      "timeSpent": 0,
+      "timerRunning": false,
+      "last_started_at": null,
+      "owner": "user:106034723478391410550"
+    },
+    {
+      "id": 1769921676043,
+      "item": "ok",
+      "status": false,
+      "timerRunning": true,
+      "last_started_at": 1769927226.4669821
+    }
+  ],
+  "users": [
+    {
+      "sub": "106034723478391410550",
+      "email": "martintheodorus4@gmail.com",
+      "name": "Martin theodorus Mathew"
+    },
+    {
+      "sub": "104983533100585780417",
+      "email": "martin_mathew@nlife.in",
+      "name": "Martin T Mathew"
+    }
+  ],
+  "total_seconds": 0
+}
