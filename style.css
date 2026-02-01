@@ -8,7 +8,7 @@
 }
 
 body {
-  background: #78c1f3;
+  background: linear-gradient(180deg, #7fc8ff 0%, #dff6ff 100%);
   min-height: 100vh;
   display: flex;
   align-items: center;
@@ -17,9 +17,11 @@ body {
 
 .container {
   background: #ffffff;
-  padding: 25px;
-  width: 550px;
-  border-radius: 10px;
+  padding: 28px;
+  width: 100%;
+  max-width: 640px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, 0.12);
 }
 
 .todo-header {
@@ -31,12 +33,13 @@ body {
 }
 
 .total-time {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
-  color: #333;
-  background: #ffe4b5;
-  padding: 8px 15px;
+  color: #2d3748;
+  background: linear-gradient(90deg, #fff7ed 0%, #fff3e0 100%);
+  padding: 8px 14px;
   border-radius: 20px;
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,0.02);
 }
 
 #totalTime {
@@ -48,10 +51,11 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #edeef0;
-  border-radius: 30px;
-  padding-left: 20px;
-  margin-bottom: 25px;
+  background: #f6f8fb;
+  border-radius: 999px;
+  padding: 10px 16px;
+  gap: 12px;
+  margin-bottom: 22px;
 }
 
 .todo-body input {
@@ -65,12 +69,13 @@ body {
 
 .todo-body button {
   cursor: pointer;
-  border-radius: 40px;
-  height: 55px;
-  width: 55px;
+  border-radius: 999px;
+  height: 52px;
+  width: 52px;
   border: none;
-  background: limegreen;
-  font-size: 24px;
+  background: #2563eb;
+  color: #fff;
+  font-size: 22px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -87,21 +92,22 @@ body {
 
 ul li {
   list-style: none;
-  font-size: 18px;
+  font-size: 17px;
   cursor: pointer;
-  padding: 10px;
+  padding: 6px 0;
 }
 
 li {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #edeef0;
-  margin-bottom: 10px;
-  border-radius: 5px;
+  background: #ffffff;
+  margin-bottom: 12px;
+  border-radius: 10px;
   opacity: 0;
-  animation: new-item-animation 0.3s linear forwards;
+  animation: new-item-animation 0.28s ease forwards;
   flex-wrap: wrap;
+  box-shadow: 0 4px 10px rgba(16,24,40,0.06);
 }
 
 .todo-content {
@@ -115,6 +121,10 @@ li {
 .todo-text {
   flex: 1;
   cursor: pointer;
+}
+
+.todo-text:hover {
+  text-decoration: underline dotted rgba(0,0,0,0.12);
 }
 
 .timer-section {
@@ -191,7 +201,7 @@ li.deleted-item {
 h5 {
   text-align: center;
   margin-bottom: 10px;
-  color: green;
+  color: #e65454;
 }
 
 .todo-controls {
